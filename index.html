@@ -27,11 +27,14 @@
           <a href="#como-funciona" data-i18n="menu.como">Como funciona</a>
           <a href="#idiomas" data-i18n="menu.idiomas">Idiomas e moedas</a>
         </nav>
-        <select id="idioma" aria-label="Idioma" data-i18n-attr="aria-label:comum.idioma">
-          <option value="pt-BR" lang="pt-BR">Português</option>
-          <option value="es" lang="es">Español</option>
-          <option value="en" lang="en">English</option>
-        </select>
+        <div class="idioma">
+          <button type="button" class="idioma__atual" aria-expanded="false" aria-controls="lista-de-idiomas" aria-label="Idioma: Português"><img src="./assets/bandeiras/pt-BR.svg" alt="" width="30" height="20" /></button>
+          <ul id="lista-de-idiomas" class="idioma__lista" hidden>
+            <li><button type="button" data-idioma="pt-BR" lang="pt-BR" aria-label="Português" title="Português"><img src="./assets/bandeiras/pt-BR.svg" alt="" width="48" height="32" /></button></li>
+            <li><button type="button" data-idioma="es" lang="es" aria-label="Español" title="Español"><img src="./assets/bandeiras/es.svg" alt="" width="48" height="32" /></button></li>
+            <li><button type="button" data-idioma="en" lang="en" aria-label="English" title="English"><img src="./assets/bandeiras/en.svg" alt="" width="48" height="32" /></button></li>
+          </ul>
+        </div>
       </div>
     </header>
 
@@ -40,8 +43,8 @@
         <div>
           <h1 data-i18n="heroi.titulo">Orce direito.<br />Controle a obra.<br />Saiba quanto sobrou.</h1>
           <p class="heroi__texto" data-i18n="heroi.texto">Orçamento profissional e controle real de cada empreitada, no celular, sem planilha complicada e até sem internet.</p>
-          <a class="botao" href="mailto:luizflaviomatias@outlook.com?subject=Quero%20testar%20o%20ObraCertaPRO" data-i18n="comum.testar" data-i18n-attr="href:comum.testar.link">Quero testar</a>
-          <p class="situacao" data-i18n="heroi.situacao">Em fase de testes. Ainda não há download público.</p>
+          <a class="botao" href="./app/" data-i18n="comum.abrir">Abrir o app</a>
+          <p class="situacao" data-i18n="heroi.situacao">Abre no navegador, sem cadastro. Os dados ficam só no seu aparelho: guarde um backup.</p>
         </div>
         <img class="heroi__tela" src="./assets/app-pt.webp" width="780" height="1520" alt="Tela do app com exemplo de obra: saldo disponível, lucro projetado e alertas de etapa perto do limite" data-i18n-attr="src:heroi.imagem;alt:heroi.imagem.alt" />
       </section>
@@ -112,8 +115,8 @@
 
       <section class="largura secao chamada">
         <h2 data-i18n="chamada.titulo">Tem uma obra para orçar agora?</h2>
-        <p data-i18n="chamada.texto">Estou procurando empreiteiros para testar com obra de verdade e dizer o que falta.</p>
-        <a class="botao" href="mailto:luizflaviomatias@outlook.com?subject=Quero%20testar%20o%20ObraCertaPRO" data-i18n="comum.testar" data-i18n-attr="href:comum.testar.link">Quero testar</a>
+        <p data-i18n="chamada.texto">Monte o primeiro orçamento em poucos minutos. Para usar sem internet, instale pelo menu do navegador.</p>
+        <a class="botao" href="./app/" data-i18n="comum.abrir">Abrir o app</a>
       </section>
     </main>
 

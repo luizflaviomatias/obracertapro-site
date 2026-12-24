@@ -20,6 +20,7 @@ Abra <http://localhost:5192>. Abrir o `index.html` direto do disco não funciona
 | `textos.js` | Traduções para espanhol e inglês |
 | `idioma.js` | Troca de idioma, com a escolha guardada no navegador |
 | `estilo.css` | Aparência |
+| `app/` | O app compilado. Não edite: é gerado por `npm run publicar` no repositório do app |
 | `assets/` | Ícone, telas do app em cada idioma e imagem de compartilhamento |
 | `fonts/` | Inter, com a licença |
 

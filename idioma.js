@@ -58,10 +58,45 @@ function aplicarIdioma(idioma) {
   }
 }
 
-const seletor = document.getElementById('idioma');
-seletor.value = idiomaInicial();
-if (seletor.value !== PORTUGUES) aplicarIdioma(seletor.value);
-seletor.addEventListener('change', () => {
-  gravarPreferencia(seletor.value);
-  aplicarIdioma(seletor.value);
+// A bandeira atual abre a lista de bandeiras. Fecha ao escolher, ao tocar fora ou com Esc.
+const seletor = document.querySelector('.idioma');
+const botao = seletor.querySelector('.idioma__atual');
+const lista = seletor.querySelector('.idioma__lista');
+
+function abrirLista(aberta) {
+  lista.hidden = !aberta;
+  botao.setAttribute('aria-expanded', String(aberta));
+}
+
+function marcarBandeira(idioma) {
+  for (const opcao of lista.querySelectorAll('[data-idioma]')) {
+    const atual = opcao.dataset.idioma === idioma;
+    opcao.toggleAttribute('aria-current', atual);
+    if (!atual) continue;
+    botao.querySelector('img').src = opcao.querySelector('img').src;
+    botao.setAttribute('aria-label', `${TEXTOS[idioma]?.['comum.idioma'] ?? 'Idioma'}: ${opcao.title}`);
+  }
+}
+
+botao.addEventListener('click', () => abrirLista(lista.hidden));
+lista.addEventListener('click', (evento) => {
+  const idioma = evento.target.closest('[data-idioma]')?.dataset.idioma;
+  if (!idioma) return;
+  gravarPreferencia(idioma);
+  aplicarIdioma(idioma);
+  marcarBandeira(idioma);
+  abrirLista(false);
+  botao.focus();
 });
+document.addEventListener('pointerdown', (evento) => {
+  if (!seletor.contains(evento.target)) abrirLista(false);
+});
+document.addEventListener('keydown', (evento) => {
+  if (evento.key !== 'Escape' || lista.hidden) return;
+  abrirLista(false);
+  botao.focus();
+});
+
+const inicial = idiomaInicial();
+if (inicial !== PORTUGUES) aplicarIdioma(inicial);
+marcarBandeira(inicial);

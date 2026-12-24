@@ -148,15 +148,57 @@ a {
   color: var(--primaria-forte);
 }
 
-select {
-  min-height: 2.75rem;
-  padding: 0 0.6rem;
-  border: 1px solid #7c8ba1;
+.idioma {
+  position: relative;
+}
+
+.idioma button {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 2px solid transparent;
   border-radius: 0.5rem;
-  background: var(--superficie);
-  color: var(--titulo);
-  font: 500 0.9375rem 'Inter', system-ui, sans-serif;
+  background: none;
   cursor: pointer;
+}
+
+.idioma button:hover {
+  background: var(--fundo);
+}
+
+.idioma img {
+  display: block;
+  border-radius: 0.25rem;
+  box-shadow: 0 0 0 1px rgb(91 107 129 / 0.4);
+}
+
+.idioma__atual {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.idioma__lista {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  right: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--borda);
+  border-radius: 0.75rem;
+  background: var(--superficie);
+  box-shadow: 0 8px 24px rgb(15 23 42 / 0.15);
+  list-style: none;
+}
+
+.idioma__lista button {
+  width: 4.5rem;
+  height: 3.5rem;
+}
+
+.idioma__lista button[aria-current] {
+  border-color: var(--primaria);
+  background: #eff6ff;
 }
 
 .heroi {
@@ -200,6 +242,7 @@ select {
 }
 
 .situacao {
+  max-width: 32rem;
   margin-top: 0.9rem;
   color: var(--apoio);
   font-size: 0.9375rem;
