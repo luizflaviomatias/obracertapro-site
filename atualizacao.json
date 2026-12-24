@@ -1,7 +1,7 @@
 {
-  "versao": "0.5.0",
-  "pacote": "https://github.com/luizflaviomatias/obracertapro-site/releases/download/v0.5.0/ObraCertaPRO-web-0.5.0.zip",
-  "sha256": "f47f26137d0a07e5a9349c7215aa18132f8db891f42f3d74e7e2697cd5a25b5e",
+  "versao": "0.6.0",
+  "pacote": "https://github.com/luizflaviomatias/obracertapro-site/releases/download/v0.6.0/ObraCertaPRO-web-0.6.0.zip",
+  "sha256": "9a4ffefdb287ae632c615550b228c5c6cd94ff267380da285b14e84adf9aff41",
   "versaoMinimaDoApk": "0.4.0",
-  "apk": "https://github.com/luizflaviomatias/obracertapro-site/releases/download/v0.5.0/ObraCertaPRO-0.5.0.apk"
+  "apk": "https://github.com/luizflaviomatias/obracertapro-site/releases/download/v0.6.0/ObraCertaPRO-0.6.0.apk"
 }
