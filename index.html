@@ -14,9 +14,9 @@
     <meta property="og:image" content="https://luizflaviomatias.github.io/obracertapro-site/assets/compartilhar.png" />
     <link rel="icon" href="./assets/icone.svg" type="image/svg+xml" />
     <link rel="preload" href="./fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./estilo.css?v=4" />
-    <script type="module" src="./idioma.js?v=4"></script>
-    <script type="module" src="./carrossel.js?v=4"></script>
+    <link rel="stylesheet" href="./estilo.css?v=5" />
+    <script type="module" src="./idioma.js?v=5"></script>
+    <script type="module" src="./carrossel.js?v=5"></script>
   </head>
   <body>
     <a class="pular" href="#conteudo" data-i18n="comum.pular">Pular para o conteúdo</a>
@@ -47,7 +47,10 @@
         <div>
           <h1 data-i18n="heroi.titulo">Orce direito.<br />Controle a obra.<br />Saiba quanto sobrou.</h1>
           <p class="heroi__texto" data-i18n="heroi.texto">Orçamento profissional e controle real de cada empreitada, no celular, sem planilha complicada e até sem internet.</p>
-          <a class="botao" href="./app/" data-i18n="comum.abrir">Abrir o app</a>
+          <div class="botoes">
+            <a class="botao" href="https://github.com/luizflaviomatias/obracertapro-site/releases/download/v0.4.0/ObraCertaPRO-0.4.0.apk" data-i18n="baixar.botao">Baixar para Android</a>
+            <a class="botao botao--claro" href="./app/" data-i18n="comum.abrir">Usar no navegador</a>
+          </div>
           <p class="situacao" data-i18n="heroi.situacao">Abre no navegador, sem cadastro. Os dados ficam só no seu aparelho: guarde um backup.</p>
         </div>
         <img class="heroi__tela" src="./assets/app-pt.webp" width="780" height="1520" alt="Tela do app com exemplo de obra: saldo disponível, lucro projetado e alertas de etapa perto do limite" data-i18n-attr="src:heroi.imagem;alt:heroi.imagem.alt" />
@@ -164,8 +167,20 @@
 
       <section class="largura secao chamada">
         <h2 data-i18n="chamada.titulo">Tem uma obra para orçar agora?</h2>
-        <p data-i18n="chamada.texto">Monte o primeiro orçamento em poucos minutos. Para usar sem internet, instale pelo menu do navegador.</p>
-        <a class="botao" href="./app/" data-i18n="comum.abrir">Abrir o app</a>
+        <p data-i18n="chamada.texto">Monte o primeiro orçamento em poucos minutos. No iPhone e no computador, instale pelo menu do navegador para usar sem internet.</p>
+        <div class="botoes">
+          <a class="botao" href="https://github.com/luizflaviomatias/obracertapro-site/releases/download/v0.4.0/ObraCertaPRO-0.4.0.apk" data-i18n="baixar.botao">Baixar para Android</a>
+          <a class="botao botao--claro" href="./app/" data-i18n="comum.abrir">Usar no navegador</a>
+        </div>
+        <div class="instalar">
+          <h3 data-i18n="baixar.titulo">Como instalar no Android</h3>
+          <ol>
+            <li data-i18n="baixar.passo1">Toque em “Baixar para Android” no celular e abra o arquivo baixado.</li>
+            <li data-i18n="baixar.passo2">Se o Android pedir, permita instalar apps do navegador que você usou. O aviso aparece porque o app ainda não está na Play Store.</li>
+            <li data-i18n="baixar.passo3">Toque em Instalar. Depois disso, o app se atualiza sozinho.</li>
+          </ol>
+          <p data-i18n="baixar.dados">Já usa pelo navegador? Os dados não passam sozinhos: salve o backup lá, em Configurações, e restaure no app instalado. Precisa do Android 8 ou mais novo.</p>
+        </div>
       </section>
     </main>
 

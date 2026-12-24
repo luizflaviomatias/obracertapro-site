@@ -241,6 +241,22 @@ a {
   background: var(--primaria-forte);
 }
 
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.botao--claro {
+  border: 2px solid var(--primaria);
+  background: var(--superficie);
+  color: var(--primaria-forte);
+}
+
+.botao--claro:hover {
+  background: #eff6ff;
+}
+
 .situacao {
   max-width: 32rem;
   margin-top: 0.9rem;
@@ -500,6 +516,25 @@ tbody th {
 .chamada p {
   max-width: 36rem;
   margin-block: 1rem 2rem;
+}
+
+.instalar {
+  max-width: 44rem;
+  margin-top: 3rem;
+}
+
+.instalar ol {
+  display: grid;
+  gap: 0.5rem;
+  margin-block: 1rem;
+  padding-left: 1.25rem;
+}
+
+.instalar p {
+  max-width: none;
+  margin: 0;
+  color: var(--apoio);
+  font-size: 0.9375rem;
 }
 
 .rodape {

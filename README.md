@@ -19,6 +19,7 @@ Abra <http://localhost:5192>. Abrir o `index.html` direto do disco não funciona
 | `index.html` | A página, com os textos em português |
 | `textos.js` | Traduções para português de Portugal, espanhol e inglês |
 | `idioma.js` | Troca de idioma, com a escolha guardada no navegador |
+| `atualizacao.json` | Versão nova do app Android: os celulares instalados leem este arquivo. Gerado no `obracertapro-app` com `npm run atualizacao` |
 | `carrossel.js` | Setas e marcadores das telas do app |
 | `estilo.css` | Aparência |
 | `app/` | O app compilado. Não edite: é gerado por `npm run publicar` no repositório do app |
