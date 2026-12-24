@@ -19,6 +19,7 @@ Abra <http://localhost:5192>. Abrir o `index.html` direto do disco não funciona
 | `index.html` | A página, com os textos em português |
 | `textos.js` | Traduções para português de Portugal, espanhol e inglês |
 | `idioma.js` | Troca de idioma, com a escolha guardada no navegador |
+| `carrossel.js` | Setas e marcadores das telas do app |
 | `estilo.css` | Aparência |
 | `app/` | O app compilado. Não edite: é gerado por `npm run publicar` no repositório do app |
 | `assets/` | Ícone, telas do app em cada idioma e imagem de compartilhamento |
@@ -31,6 +32,10 @@ Abra <http://localhost:5192>. Abrir o `index.html` direto do disco não funciona
 2. Outros idiomas: edite a mesma chave (`data-i18n`) no `textos.js`.
 
 Para mandar o link já em um idioma, use `?lang=es`, `?lang=en`, `?lang=pt` ou `?lang=pt-PT`.
+
+## Mudou CSS ou JavaScript? Suba o `?v=`
+
+O navegador guarda os arquivos por 10 minutos. Sem trocar o número, quem já visitou recebe a página nova com o estilo velho. Troque o mesmo `?v=N` no `index.html`, no `idioma.js` e no `playstore/index.html`.
 
 ## Publicar (GitHub Pages)
 

@@ -14,8 +14,9 @@
     <meta property="og:image" content="https://luizflaviomatias.github.io/obracertapro-site/assets/compartilhar.png" />
     <link rel="icon" href="./assets/icone.svg" type="image/svg+xml" />
     <link rel="preload" href="./fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./estilo.css" />
-    <script type="module" src="./idioma.js"></script>
+    <link rel="stylesheet" href="./estilo.css?v=3" />
+    <script type="module" src="./idioma.js?v=3"></script>
+    <script type="module" src="./carrossel.js?v=3"></script>
   </head>
   <body>
     <a class="pular" href="#conteudo" data-i18n="comum.pular">Pular para o conteúdo</a>
@@ -89,18 +90,27 @@
         </ol>
       </section>
 
-      <section id="telas" class="telas">
-        <h2 class="largura" data-i18n="telas.titulo">Veja o app por dentro</h2>
-        <ul class="telas__lista" tabindex="0" aria-label="Telas do app" data-i18n-attr="aria-label:telas.rotulo">
-          <li><img src="./assets/telas/1-resumo-pt.webp" width="540" height="960" loading="lazy" alt="Veja quanto a obra ainda pode gastar" data-i18n-attr="src:telas.resumo;alt:telas.resumo.alt" /></li>
-          <li><img src="./assets/telas/2-orcamento-pt.webp" width="540" height="960" loading="lazy" alt="Orçamento por etapa, com BDI" data-i18n-attr="src:telas.orcamento;alt:telas.orcamento.alt" /></li>
-          <li><img src="./assets/telas/3-proposta-pt.webp" width="540" height="960" loading="lazy" alt="Proposta pronta, sem mostrar o seu custo" data-i18n-attr="src:telas.proposta;alt:telas.proposta.alt" /></li>
-          <li><img src="./assets/telas/4-gastos-pt.webp" width="540" height="960" loading="lazy" alt="Cada gasto na etapa certa" data-i18n-attr="src:telas.gastos;alt:telas.gastos.alt" /></li>
-          <li><img src="./assets/telas/5-aditivos-pt.webp" width="540" height="960" loading="lazy" alt="Serviço extra só com o aceite do cliente" data-i18n-attr="src:telas.aditivos;alt:telas.aditivos.alt" /></li>
-          <li><img src="./assets/telas/6-medicoes-pt.webp" width="540" height="960" loading="lazy" alt="O que já recebeu e o que falta receber" data-i18n-attr="src:telas.medicoes;alt:telas.medicoes.alt" /></li>
-          <li><img src="./assets/telas/7-obras-pt.webp" width="540" height="960" loading="lazy" alt="Todas as obras em um só lugar" data-i18n-attr="src:telas.obras;alt:telas.obras.alt" /></li>
-          <li><img src="./assets/telas/8-clientes-pt.webp" width="540" height="960" loading="lazy" alt="Clientes a um toque do WhatsApp" data-i18n-attr="src:telas.clientes;alt:telas.clientes.alt" /></li>
-        </ul>
+      <section id="telas" class="largura secao">
+        <h2 data-i18n="telas.titulo">Veja o app por dentro</h2>
+        <div class="carrossel">
+          <ul class="carrossel__lista" tabindex="0" aria-label="Telas do app" data-i18n-attr="aria-label:telas.rotulo">
+            <li><img src="./assets/telas/1-resumo-pt.webp" width="540" height="960" loading="lazy" alt="Veja quanto a obra ainda pode gastar" data-i18n-attr="src:telas.resumo;alt:telas.resumo.alt" /></li>
+            <li><img src="./assets/telas/2-orcamento-pt.webp" width="540" height="960" loading="lazy" alt="Orçamento por etapa, com BDI" data-i18n-attr="src:telas.orcamento;alt:telas.orcamento.alt" /></li>
+            <li><img src="./assets/telas/3-proposta-pt.webp" width="540" height="960" loading="lazy" alt="Proposta pronta, sem mostrar o seu custo" data-i18n-attr="src:telas.proposta;alt:telas.proposta.alt" /></li>
+            <li><img src="./assets/telas/4-gastos-pt.webp" width="540" height="960" loading="lazy" alt="Cada gasto na etapa certa" data-i18n-attr="src:telas.gastos;alt:telas.gastos.alt" /></li>
+            <li><img src="./assets/telas/5-aditivos-pt.webp" width="540" height="960" loading="lazy" alt="Serviço extra só com o aceite do cliente" data-i18n-attr="src:telas.aditivos;alt:telas.aditivos.alt" /></li>
+            <li><img src="./assets/telas/6-medicoes-pt.webp" width="540" height="960" loading="lazy" alt="O que já recebeu e o que falta receber" data-i18n-attr="src:telas.medicoes;alt:telas.medicoes.alt" /></li>
+            <li><img src="./assets/telas/7-obras-pt.webp" width="540" height="960" loading="lazy" alt="Todas as obras em um só lugar" data-i18n-attr="src:telas.obras;alt:telas.obras.alt" /></li>
+            <li><img src="./assets/telas/8-clientes-pt.webp" width="540" height="960" loading="lazy" alt="Clientes a um toque do WhatsApp" data-i18n-attr="src:telas.clientes;alt:telas.clientes.alt" /></li>
+          </ul>
+          <button type="button" class="carrossel__seta carrossel__seta--anterior" aria-label="Telas anteriores" data-i18n-attr="aria-label:telas.anterior" hidden>
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>
+          </button>
+          <button type="button" class="carrossel__seta carrossel__seta--proxima" aria-label="Próximas telas" data-i18n-attr="aria-label:telas.proxima" hidden>
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </button>
+          <div class="carrossel__marcadores" aria-hidden="true"></div>
+        </div>
       </section>
 
       <section id="idiomas" class="faixa">

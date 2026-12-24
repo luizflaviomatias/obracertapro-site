@@ -307,32 +307,94 @@ a {
   margin-top: 0.5rem;
 }
 
-.telas {
-  padding-bottom: 5rem;
+.carrossel {
+  --espaco: 1.25rem;
+  --por-pagina: 4;
+  position: relative;
+  margin-top: 2rem;
 }
 
-/* Corre para o lado, alinhada com o resto da página na primeira tela. */
-.telas__lista {
+.carrossel__lista {
+  position: relative;
   display: flex;
-  gap: 1.25rem;
-  margin: 2rem 0 0;
-  padding: 0.25rem max(1.25rem, (100% - 70rem) / 2) 1rem;
+  gap: var(--espaco);
+  margin: 0;
+  padding: 0;
   overflow-x: auto;
   list-style: none;
-  scroll-snap-type: x proximity;
-  scroll-padding-inline: max(1.25rem, (100% - 70rem) / 2);
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
 }
 
-.telas__lista li {
-  flex: none;
+.carrossel__lista::-webkit-scrollbar {
+  display: none;
+}
+
+.carrossel__lista li {
+  flex: 0 0 calc((100% - (var(--por-pagina) - 1) * var(--espaco)) / var(--por-pagina));
   scroll-snap-align: start;
 }
 
-.telas__lista img {
+.carrossel__lista img {
   display: block;
-  width: min(17rem, 72vw);
+  width: 100%;
   height: auto;
   border-radius: 1rem;
+}
+
+.carrossel__seta {
+  position: absolute;
+  top: calc(50% - 2.5rem);
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  padding: 0;
+  border: 1px solid var(--borda);
+  border-radius: 50%;
+  background: var(--superficie);
+  box-shadow: 0 4px 14px rgb(15 23 42 / 0.2);
+  color: var(--titulo);
+  cursor: pointer;
+}
+
+.carrossel__seta[hidden],
+.carrossel__seta:disabled {
+  display: none;
+}
+
+.carrossel__seta:hover {
+  color: var(--primaria-forte);
+}
+
+.carrossel__seta--anterior {
+  left: -1rem;
+}
+
+.carrossel__seta--proxima {
+  right: -1rem;
+}
+
+.carrossel__marcadores {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.carrossel__marcadores span {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 1rem;
+  background: #b6c2d1;
+  transition: width 0.2s;
+}
+
+.carrossel__marcadores [data-atual] {
+  width: 1.5rem;
+  background: var(--primaria);
 }
 
 .idiomas {
@@ -411,8 +473,8 @@ tbody th {
     padding-block: 3.5rem;
   }
 
-  .telas {
-    padding-bottom: 3.5rem;
+  .carrossel {
+    --por-pagina: 3;
   }
 
   .problemas > div,
@@ -450,8 +512,18 @@ tbody th {
   }
 }
 
+/* Uma tela por vez, com largura de celular e centralizada. */
+@media (max-width: 36rem) {
+  .carrossel {
+    --por-pagina: 1;
+    max-width: 17rem;
+    margin-inline: auto;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html,
+  .carrossel__lista {
     scroll-behavior: auto;
   }
 }
