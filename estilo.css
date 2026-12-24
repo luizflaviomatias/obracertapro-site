@@ -397,6 +397,61 @@ a {
   background: var(--primaria);
 }
 
+.plano {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem 4rem;
+  align-items: center;
+}
+
+.plano > div > p:not(.plano__valor) {
+  margin-top: 1rem;
+}
+
+.plano__cartao {
+  padding: 2rem;
+  border: 2px solid var(--primaria);
+  border-radius: 1rem;
+  background: var(--superficie);
+}
+
+.plano__valor {
+  margin-top: 0.25rem;
+  color: var(--titulo);
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.plano__valor span {
+  color: var(--apoio);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.plano__cartao ul {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1.25rem 0 1.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.plano__cartao li {
+  position: relative;
+  padding-left: 1.75rem;
+}
+
+.plano__cartao li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--primaria);
+  font-weight: 700;
+}
+
 .idiomas {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -477,6 +532,10 @@ tbody th {
     --por-pagina: 3;
   }
 
+  .plano {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .problemas > div,
   .passos {
     grid-template-columns: minmax(0, 1fr);
@@ -518,6 +577,17 @@ tbody th {
     --por-pagina: 1;
     max-width: 17rem;
     margin-inline: auto;
+  }
+
+  .plano__cartao {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .plano__cartao .botao {
+    display: flex;
+    justify-content: center;
+    padding-inline: 0.75rem;
+    text-align: center;
   }
 }
 
