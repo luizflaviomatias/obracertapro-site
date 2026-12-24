@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title data-i18n="pagina.titulo">ObraCertaPRO: orçamento e controle de empreitada</title>
-    <meta name="description" content="Orçamento profissional, custo previsto x realizado, aditivos e medições de cada empreitada. No celular, sem internet e sem planilha complicada." data-i18n-attr="content:pagina.descricao" />
+    <meta name="description" content="Orçamento profissional, custo previsto x realizado, aditivos e recebimentos de cada empreitada. No celular, sem internet e sem planilha complicada." data-i18n-attr="content:pagina.descricao" />
     <meta name="theme-color" content="#2563EB" />
     <link rel="canonical" href="https://luizflaviomatias.github.io/obracertapro-site/" />
     <meta property="og:type" content="website" />
@@ -14,10 +14,12 @@
     <meta property="og:image" content="https://luizflaviomatias.github.io/obracertapro-site/assets/compartilhar.png" />
     <link rel="icon" href="./assets/icone.svg" type="image/svg+xml" />
     <link rel="preload" href="./fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <script src="./tema.js?v=9"></script>
-    <link rel="stylesheet" href="./estilo.css?v=9" />
-    <script type="module" src="./idioma.js?v=9"></script>
-    <script type="module" src="./carrossel.js?v=9"></script>
+    <link rel="stylesheet" href="./tutoriais/tutorial.css?v=10" />
+    <script type="module" src="./tutoriais/tutorial.js?v=10"></script>
+    <script src="./tema.js?v=10"></script>
+    <link rel="stylesheet" href="./estilo.css?v=10" />
+    <script type="module" src="./idioma.js?v=10"></script>
+    <script type="module" src="./carrossel.js?v=10"></script>
   </head>
   <body>
     <a class="pular" href="#conteudo" data-i18n="comum.pular">Pular para o conteúdo</a>
@@ -27,6 +29,7 @@
         <nav class="topo__menu" aria-label="Seções" data-i18n-attr="aria-label:comum.secoes">
           <a href="#problemas" data-i18n="menu.problemas">O que resolve</a>
           <a href="#como-funciona" data-i18n="menu.como">Como funciona</a>
+          <a href="#tutorial" data-i18n="menu.tutorial">Tutorial</a>
           <a href="#telas" data-i18n="menu.telas">Telas</a>
           <a href="#plano" data-i18n="menu.plano">Preço</a>
           <a href="#idiomas" data-i18n="menu.idiomas">Idiomas e moedas</a>
@@ -90,13 +93,71 @@
           </li>
           <li>
             <h3 data-i18n="como.acompanhe">Acompanhe</h3>
-            <p data-i18n="como.acompanhe.texto">Lance os gastos no canteiro e veja previsto x realizado por etapa. Programe as medições e saiba o que está atrasado para receber.</p>
+            <p data-i18n="como.acompanhe.texto">Lance os gastos no canteiro e veja previsto x realizado por etapa. Combine as datas de pagamento e saiba o que está atrasado para receber.</p>
           </li>
           <li>
             <h3 data-i18n="como.feche">Feche com lucro real</h3>
             <p data-i18n="como.feche.texto">Contrato, mais aditivos aprovados, menos tudo o que foi gasto. O número final é o que sobrou de verdade, e ensina a orçar a próxima.</p>
           </li>
         </ol>
+      </section>
+
+      <section id="tutorial" class="faixa" aria-labelledby="titulo-tutorial" data-tutorial>
+        <div class="largura">
+          <h2 id="titulo-tutorial" data-i18n="tutorial.titulo">Tutorial em vídeo</h2>
+          <p data-i18n="tutorial.texto">Em poucos minutos: do primeiro orçamento ao dinheiro recebido.</p>
+          <div class="tutorial">
+            <figure class="tutorial__video">
+              <video controls preload="none" playsinline width="720" height="1558" poster="./tutoriais/obracertapro-tutorial-poster.jpg" aria-labelledby="titulo-tutorial" aria-describedby="nota-tutorial">
+                <source src="./tutoriais/obracertapro-tutorial.webm" type='video/webm; codecs="vp9"' />
+                <source src="./tutoriais/obracertapro-tutorial.mp4" type="video/mp4" />
+                <track kind="captions" src="./tutoriais/obracertapro-tutorial.vtt" srclang="pt-BR" label="Português (Brasil)" default />
+                <track kind="chapters" src="./tutoriais/obracertapro-tutorial-capitulos.vtt" srclang="pt-BR" label="Capítulos" />
+                <a href="./tutoriais/obracertapro-tutorial.mp4">Baixar o vídeo (MP4)</a>
+              </video>
+            </figure>
+            <div>
+              <h3 data-i18n="tutorial.capitulos">Capítulos</h3>
+              <ol class="tutorial__capitulos">
+                <li><button type="button" data-tempo="7.2"><span class="tutorial__tempo">0:07</span> <span data-i18n="tutorial.comece">Comece a empreitada</span></button></li>
+                <li><button type="button" data-tempo="30.9"><span class="tutorial__tempo">0:30</span> <span data-i18n="tutorial.orcamento">Monte o orçamento</span></button></li>
+                <li><button type="button" data-tempo="55.0"><span class="tutorial__tempo">0:55</span> <span data-i18n="tutorial.proposta">Mande a proposta</span></button></li>
+                <li><button type="button" data-tempo="63.9"><span class="tutorial__tempo">1:03</span> <span data-i18n="tutorial.feche">Feche a obra</span></button></li>
+                <li><button type="button" data-tempo="71.1"><span class="tutorial__tempo">1:11</span> <span data-i18n="tutorial.gastos">Lance os gastos</span></button></li>
+                <li><button type="button" data-tempo="83.1"><span class="tutorial__tempo">1:23</span> <span data-i18n="tutorial.aditivo">Registre o serviço extra</span></button></li>
+                <li><button type="button" data-tempo="96.4"><span class="tutorial__tempo">1:36</span> <span data-i18n="tutorial.receba">Receba em dia</span></button></li>
+                <li><button type="button" data-tempo="118.5"><span class="tutorial__tempo">1:58</span> <span data-i18n="tutorial.valores">Esconda os valores</span></button></li>
+                <li><button type="button" data-tempo="124.7"><span class="tutorial__tempo">2:04</span> <span data-i18n="tutorial.backup">Guarde um backup</span></button></li>
+              </ol>
+              <details class="tutorial__transcricao">
+                <summary data-i18n="tutorial.transcricao">Ler a transcrição</summary>
+                <div lang="pt-BR">
+                  <h4>Comece a empreitada</h4>
+                  <p>Instalou, abriu, usou. São 15 dias grátis, sem cartão e sem cadastro. Toque no botão de mais e dê um nome para a obra. Cadastre o cliente com endereço e WhatsApp. No orçamento ele é opcional. Diga por quantos dias o orçamento vale, e o app calcula a data.</p>
+                  <h4>Monte o orçamento</h4>
+                  <p>Divida a obra em etapas. Em cada uma, liste o material e a mão de obra. Com o BDI, o preço para o cliente sai na hora. E o app mostra a margem de verdade.</p>
+                  <h4>Mande a proposta</h4>
+                  <p>A proposta fica pronta sozinha, sem mostrar o seu custo. Salve em PDF ou envie o resumo pelo WhatsApp.</p>
+                  <h4>Feche a obra</h4>
+                  <p>O cliente aprovou? O preço fica travado, e a obra pode começar.</p>
+                  <h4>Lance os gastos</h4>
+                  <p>Comprou material ou pagou uma diária? Lance o gasto na etapa certa. Quando a etapa passa de 80% do previsto, o app avisa, antes de estourar.</p>
+                  <h4>Registre o serviço extra</h4>
+                  <p>O cliente pediu algo a mais? Registre como aditivo e peça a aprovação pelo WhatsApp. Ele só entra no contrato depois do sim do cliente.</p>
+                  <h4>Receba em dia</h4>
+                  <p>Em Recebimentos, combine cada pagamento do cliente, com valor e data. O dinheiro entrou? Toque em Recebi. O Financeiro junta todas as obras: quanto falta receber e quanto já entrou.</p>
+                  <h4>Esconda os valores</h4>
+                  <p>Tem gente perto? Toque no olho e os valores somem. Toque de novo para mostrar.</p>
+                  <h4>Guarde um backup</h4>
+                  <p>Os dados ficam só no seu aparelho. Em Mais, Configurações, salve um backup de vez em quando.</p>
+                  <h4>Pronto!</h4>
+                  <p>Pronto! O app funciona até sem internet, no Android e no navegador. Experimente por 15 dias, grátis.</p>
+                </div>
+              </details>
+              <p class="tutorial__nota" id="nota-tutorial" data-i18n="tutorial.nota">Vídeo narrado, com legendas. Obra e valores de exemplo.</p>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section id="telas" class="largura secao">
@@ -162,7 +223,7 @@
             <li data-i18n="plano.gratis">15 dias grátis para começar</li>
             <li data-i18n="plano.obras">Obras, orçamentos e clientes sem limite</li>
             <li data-i18n="plano.proposta">Proposta em PDF com a sua logo e resumo no WhatsApp</li>
-            <li data-i18n="plano.controle">Previsto x realizado, aditivos e medições</li>
+            <li data-i18n="plano.controle">Previsto x realizado, aditivos e recebimentos</li>
             <li data-i18n="plano.offline">Funciona sem internet, em quatro idiomas e quatro moedas</li>
             <li data-i18n="plano.cancelar">Cancele quando quiser</li>
           </ul>

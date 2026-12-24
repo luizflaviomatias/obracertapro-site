@@ -22,6 +22,7 @@ Abra <http://localhost:5192>. Abrir o `index.html` direto do disco não funciona
 | `atualizacao.json` | Versão nova do app Android: os celulares instalados leem este arquivo. Gerado no `obracertapro-app` com `npm run atualizacao` |
 | `carrossel.js` | Setas e marcadores das telas do app |
 | `estilo.css` | Aparência |
+| `tutoriais/` | Vídeo do tutorial, legendas e os scripts que o gravam (`tutoriais/gravacao/README.md`) |
 | `app/` | O app compilado. Não edite: é gerado por `npm run publicar` no repositório do app |
 | `assets/` | Ícone, telas do app em cada idioma e imagem de compartilhamento |
 | `playstore/` | Imagens da Play Store e o ZIP. Não edite: são geradas por `loja/gerarImagens.mjs` no repositório do app |
