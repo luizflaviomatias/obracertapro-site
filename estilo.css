@@ -14,6 +14,23 @@
   --texto: #334155;
   --titulo: #0f172a;
   --apoio: #5b6b81;
+  --primaria-ativa: #1d4ed8;
+  --primaria-suave: #eff6ff;
+  --marcador: #b6c2d1;
+  color-scheme: light;
+}
+
+:root[data-tema='escuro'] {
+  --fundo: #0b1220;
+  --superficie: #162033;
+  --borda: #2b3a52;
+  --primaria-forte: #93bbfd;
+  --primaria-suave: #1c2f57;
+  --texto: #cbd5e1;
+  --titulo: #f1f5f9;
+  --apoio: #9fb0c6;
+  --marcador: #52637d;
+  color-scheme: dark;
 }
 
 *,
@@ -84,7 +101,7 @@ a {
 }
 
 :focus-visible {
-  outline: 2px solid var(--primaria);
+  outline: 2px solid var(--primaria-forte);
   outline-offset: 3px;
 }
 
@@ -129,7 +146,7 @@ a {
 }
 
 .marca b {
-  color: var(--primaria);
+  color: var(--primaria-forte);
 }
 
 .topo__menu {
@@ -146,6 +163,41 @@ a {
 
 .topo__menu a:hover {
   color: var(--primaria-forte);
+}
+
+.tema {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-right: -1rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.5rem;
+  background: none;
+  color: var(--apoio);
+  cursor: pointer;
+}
+
+.tema:hover {
+  background: var(--fundo);
+  color: var(--titulo);
+}
+
+.tema svg {
+  width: 1.375rem;
+  height: 1.375rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Mostra o tema para o qual o toque leva. */
+:root[data-tema='escuro'] .tema__lua,
+:root:not([data-tema='escuro']) .tema__sol {
+  display: none;
 }
 
 .idioma {
@@ -198,7 +250,7 @@ a {
 
 .idioma__lista button[aria-current] {
   border-color: var(--primaria);
-  background: #eff6ff;
+  background: var(--primaria-suave);
 }
 
 .heroi {
@@ -238,7 +290,7 @@ a {
 }
 
 .botao:hover {
-  background: var(--primaria-forte);
+  background: var(--primaria-ativa);
 }
 
 .botoes {
@@ -254,7 +306,7 @@ a {
 }
 
 .botao--claro:hover {
-  background: #eff6ff;
+  background: var(--primaria-suave);
 }
 
 .situacao {
@@ -404,7 +456,7 @@ a {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 1rem;
-  background: #b6c2d1;
+  background: var(--marcador);
   transition: width 0.2s;
 }
 
@@ -464,7 +516,7 @@ a {
   content: '✓';
   position: absolute;
   left: 0;
-  color: var(--primaria);
+  color: var(--primaria-forte);
   font-weight: 700;
 }
 

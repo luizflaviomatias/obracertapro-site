@@ -7,9 +7,22 @@
     <meta name="description" content="Orçamento, previsto x realizado, aditivos e medições de empreitadas." />
     <link rel="icon" href="./icons/icone.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <script>
+      // Antes do primeiro desenho: quem usa o tema escuro não vê um clarão branco ao abrir.
+      (function () {
+        var tema;
+        try {
+          tema = JSON.parse(localStorage.getItem('obracertapro:preferencias') || '{}').tema;
+        } catch (erro) {
+          console.warn('Preferências não lidas; vale o tema do aparelho.', erro);
+        }
+        var escuro = tema === 'escuro' || (tema !== 'claro' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.tema = escuro ? 'escuro' : 'claro';
+      })();
+    </script>
     <title>ObraCertaPRO</title>
-    <script type="module" crossorigin src="./assets/index-BQ4dIasB.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-iLT886_v.css">
+    <script type="module" crossorigin src="./assets/index-C21WBsXY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-qpRdQrIK.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
