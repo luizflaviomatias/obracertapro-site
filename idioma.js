@@ -2,7 +2,7 @@
 //   data-i18n="chave"                       troca o conteúdo do elemento
 //   data-i18n-attr="attr:chave;attr:chave"  troca atributos (href, src, alt, aria-label...)
 // O português do HTML é guardado ao carregar; os outros idiomas precisam de dicionário.
-import { TEXTOS } from './textos.js?v=6';
+import { TEXTOS } from './textos.js?v=7';
 
 const PORTUGUES = 'pt-BR';
 const IDIOMAS = [PORTUGUES, ...Object.keys(TEXTOS)];

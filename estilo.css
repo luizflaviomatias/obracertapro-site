@@ -483,6 +483,12 @@ a {
   background: var(--superficie);
 }
 
+.plano__nota {
+  margin-top: 1rem;
+  color: var(--apoio);
+  font-size: 0.9375rem;
+}
+
 .plano__valor {
   margin-top: 0.25rem;
   color: var(--titulo);
@@ -594,6 +600,10 @@ tbody th {
   border-top: 1px solid var(--borda);
   color: var(--apoio);
   font-size: 0.9375rem;
+}
+
+.rodape p + p {
+  margin-top: 0.5rem;
 }
 
 @media (max-width: 52rem) {
