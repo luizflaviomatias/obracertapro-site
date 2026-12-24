@@ -25,12 +25,14 @@
         <nav class="topo__menu" aria-label="Seções" data-i18n-attr="aria-label:comum.secoes">
           <a href="#problemas" data-i18n="menu.problemas">O que resolve</a>
           <a href="#como-funciona" data-i18n="menu.como">Como funciona</a>
+          <a href="#telas" data-i18n="menu.telas">Telas</a>
           <a href="#idiomas" data-i18n="menu.idiomas">Idiomas e moedas</a>
         </nav>
         <div class="idioma">
-          <button type="button" class="idioma__atual" aria-expanded="false" aria-controls="lista-de-idiomas" aria-label="Idioma: Português"><img src="./assets/bandeiras/pt-BR.svg" alt="" width="30" height="20" /></button>
+          <button type="button" class="idioma__atual" aria-expanded="false" aria-controls="lista-de-idiomas" aria-label="Idioma: Português (Brasil)"><img src="./assets/bandeiras/pt-BR.svg" alt="" width="30" height="20" /></button>
           <ul id="lista-de-idiomas" class="idioma__lista" hidden>
-            <li><button type="button" data-idioma="pt-BR" lang="pt-BR" aria-label="Português" title="Português"><img src="./assets/bandeiras/pt-BR.svg" alt="" width="48" height="32" /></button></li>
+            <li><button type="button" data-idioma="pt-BR" lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)"><img src="./assets/bandeiras/pt-BR.svg" alt="" width="48" height="32" /></button></li>
+            <li><button type="button" data-idioma="pt-PT" lang="pt-PT" aria-label="Português (Portugal)" title="Português (Portugal)"><img src="./assets/bandeiras/pt-PT.svg" alt="" width="48" height="32" /></button></li>
             <li><button type="button" data-idioma="es" lang="es" aria-label="Español" title="Español"><img src="./assets/bandeiras/es.svg" alt="" width="48" height="32" /></button></li>
             <li><button type="button" data-idioma="en" lang="en" aria-label="English" title="English"><img src="./assets/bandeiras/en.svg" alt="" width="48" height="32" /></button></li>
           </ul>
@@ -87,10 +89,24 @@
         </ol>
       </section>
 
+      <section id="telas" class="telas">
+        <h2 class="largura" data-i18n="telas.titulo">Veja o app por dentro</h2>
+        <ul class="telas__lista" tabindex="0" aria-label="Telas do app" data-i18n-attr="aria-label:telas.rotulo">
+          <li><img src="./assets/telas/1-resumo-pt.webp" width="540" height="960" loading="lazy" alt="Veja quanto a obra ainda pode gastar" data-i18n-attr="src:telas.resumo;alt:telas.resumo.alt" /></li>
+          <li><img src="./assets/telas/2-orcamento-pt.webp" width="540" height="960" loading="lazy" alt="Orçamento por etapa, com BDI" data-i18n-attr="src:telas.orcamento;alt:telas.orcamento.alt" /></li>
+          <li><img src="./assets/telas/3-proposta-pt.webp" width="540" height="960" loading="lazy" alt="Proposta pronta, sem mostrar o seu custo" data-i18n-attr="src:telas.proposta;alt:telas.proposta.alt" /></li>
+          <li><img src="./assets/telas/4-gastos-pt.webp" width="540" height="960" loading="lazy" alt="Cada gasto na etapa certa" data-i18n-attr="src:telas.gastos;alt:telas.gastos.alt" /></li>
+          <li><img src="./assets/telas/5-aditivos-pt.webp" width="540" height="960" loading="lazy" alt="Serviço extra só com o aceite do cliente" data-i18n-attr="src:telas.aditivos;alt:telas.aditivos.alt" /></li>
+          <li><img src="./assets/telas/6-medicoes-pt.webp" width="540" height="960" loading="lazy" alt="O que já recebeu e o que falta receber" data-i18n-attr="src:telas.medicoes;alt:telas.medicoes.alt" /></li>
+          <li><img src="./assets/telas/7-obras-pt.webp" width="540" height="960" loading="lazy" alt="Todas as obras em um só lugar" data-i18n-attr="src:telas.obras;alt:telas.obras.alt" /></li>
+          <li><img src="./assets/telas/8-clientes-pt.webp" width="540" height="960" loading="lazy" alt="Clientes a um toque do WhatsApp" data-i18n-attr="src:telas.clientes;alt:telas.clientes.alt" /></li>
+        </ul>
+      </section>
+
       <section id="idiomas" class="faixa">
         <div class="largura idiomas">
           <div>
-            <h2 data-i18n="idiomas.titulo">Três idiomas, três moedas</h2>
+            <h2 data-i18n="idiomas.titulo">Quatro idiomas, quatro moedas</h2>
             <p data-i18n="idiomas.texto">O app sugere a moeda pelo idioma, e você troca se quiser. Dá para trabalhar em português e cobrar em dólar: o valor sai escrito do jeito que o cliente lê.</p>
           </div>
           <div class="tabela">
@@ -101,12 +117,14 @@
                   <th scope="col">BRL</th>
                   <th scope="col">USD</th>
                   <th scope="col">EUR</th>
+                  <th scope="col">GBP</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><th scope="row" lang="pt-BR">Português</th><td>R$ 12.500,00</td><td>$ 12.500,00</td><td>€ 12.500,00</td></tr>
-                <tr><th scope="row" lang="es">Español</th><td>12.500,00 R$</td><td>12.500,00 $</td><td>12.500,00 €</td></tr>
-                <tr><th scope="row" lang="en">English</th><td>R$12,500.00</td><td>$12,500.00</td><td>€12,500.00</td></tr>
+                <tr><th scope="row" lang="pt-BR">Português (Brasil)</th><td>R$ 12.500,00</td><td>$ 12.500,00</td><td>€ 12.500,00</td><td>£ 12.500,00</td></tr>
+                <tr><th scope="row" lang="pt-PT">Português (Portugal)</th><td>12 500,00 R$</td><td>12 500,00 $</td><td>12 500,00 €</td><td>12 500,00 £</td></tr>
+                <tr><th scope="row" lang="es">Español</th><td>12.500,00 R$</td><td>12.500,00 $</td><td>12.500,00 €</td><td>12.500,00 £</td></tr>
+                <tr><th scope="row" lang="en">English</th><td>R$12,500.00</td><td>$12,500.00</td><td>€12,500.00</td><td>£12,500.00</td></tr>
               </tbody>
             </table>
           </div>

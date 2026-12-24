@@ -17,19 +17,20 @@ Abra <http://localhost:5192>. Abrir o `index.html` direto do disco não funciona
 | Arquivo | O que é |
 |---|---|
 | `index.html` | A página, com os textos em português |
-| `textos.js` | Traduções para espanhol e inglês |
+| `textos.js` | Traduções para português de Portugal, espanhol e inglês |
 | `idioma.js` | Troca de idioma, com a escolha guardada no navegador |
 | `estilo.css` | Aparência |
 | `app/` | O app compilado. Não edite: é gerado por `npm run publicar` no repositório do app |
 | `assets/` | Ícone, telas do app em cada idioma e imagem de compartilhamento |
+| `playstore/` | Imagens da Play Store e o ZIP. Não edite: são geradas por `loja/gerarImagens.mjs` no repositório do app |
 | `fonts/` | Inter, com a licença |
 
 ## Mudar um texto
 
 1. Português: edite o `index.html`.
-2. Espanhol e inglês: edite a mesma chave (`data-i18n`) no `textos.js`.
+2. Outros idiomas: edite a mesma chave (`data-i18n`) no `textos.js`.
 
-Para mandar o link já em um idioma, use `?lang=es`, `?lang=en` ou `?lang=pt`.
+Para mandar o link já em um idioma, use `?lang=es`, `?lang=en`, `?lang=pt` ou `?lang=pt-PT`.
 
 ## Publicar (GitHub Pages)
 

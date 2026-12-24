@@ -307,14 +307,42 @@ a {
   margin-top: 0.5rem;
 }
 
+.telas {
+  padding-bottom: 5rem;
+}
+
+/* Corre para o lado, alinhada com o resto da página na primeira tela. */
+.telas__lista {
+  display: flex;
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 0.25rem max(1.25rem, (100% - 70rem) / 2) 1rem;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: max(1.25rem, (100% - 70rem) / 2);
+}
+
+.telas__lista li {
+  flex: none;
+  scroll-snap-align: start;
+}
+
+.telas__lista img {
+  display: block;
+  width: min(17rem, 72vw);
+  height: auto;
+  border-radius: 1rem;
+}
+
 .idiomas {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
-  align-items: center;
-  gap: 3.5rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
 }
 
 .idiomas p {
+  max-width: 40rem;
   margin-top: 1rem;
 }
 
@@ -369,8 +397,7 @@ tbody th {
     display: none;
   }
 
-  .heroi,
-  .idiomas {
+  .heroi {
     grid-template-columns: minmax(0, 1fr);
     gap: 3rem;
   }
@@ -384,6 +411,10 @@ tbody th {
     padding-block: 3.5rem;
   }
 
+  .telas {
+    padding-bottom: 3.5rem;
+  }
+
   .problemas > div,
   .passos {
     grid-template-columns: minmax(0, 1fr);
@@ -393,11 +424,29 @@ tbody th {
     gap: 0.75rem;
   }
 
+  /* Cinco colunas não cabem no celular: cada idioma vira um bloco, e o símbolo já diz a moeda. */
+  thead {
+    position: absolute;
+    left: -999rem;
+  }
+
+  tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.35rem 1rem;
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--borda);
+  }
+
+  tbody th {
+    grid-column: 1 / -1;
+  }
+
   th,
-  td,
-  thead th {
-    padding-inline: 0 0.1rem;
-    font-size: clamp(0.75rem, 3.5vw, 0.9375rem);
+  td {
+    padding: 0;
+    border: 0;
+    text-align: left;
   }
 }
 

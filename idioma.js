@@ -1,7 +1,7 @@
 // Troca de idioma sem recarregar, adaptada do site do KimePro.
 //   data-i18n="chave"                       troca o conteúdo do elemento
 //   data-i18n-attr="attr:chave;attr:chave"  troca atributos (href, src, alt, aria-label...)
-// O português do HTML é guardado ao carregar; só espanhol e inglês precisam de dicionário.
+// O português do HTML é guardado ao carregar; os outros idiomas precisam de dicionário.
 import { TEXTOS } from './textos.js';
 
 const PORTUGUES = 'pt-BR';
@@ -26,7 +26,9 @@ const atributos = [...document.querySelectorAll('[data-i18n-attr]')].flatMap((el
 function idiomaInicial() {
   const pedidos = [new URLSearchParams(location.search).get('lang'), lerPreferencia(), ...navigator.languages];
   for (const pedido of pedidos) {
-    const lingua = pedido?.toLowerCase().split('-')[0];
+    const [lingua, regiao] = pedido?.toLowerCase().split('-') ?? [];
+    // Angola, Moçambique e os demais escrevem como em Portugal; "pt" sozinho é o do Brasil.
+    if (lingua === 'pt') return regiao === undefined || regiao === 'br' ? PORTUGUES : 'pt-PT';
     const achado = IDIOMAS.find((idioma) => idioma.split('-')[0] === lingua);
     if (achado) return achado;
   }
